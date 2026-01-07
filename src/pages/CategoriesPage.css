@@ -1,0 +1,7 @@
+/* Reuse styles from ProductsPage.css */
+@import './ProductsPage.css';
+
+.categories-page {
+  max-width: 1200px;
+}
+
